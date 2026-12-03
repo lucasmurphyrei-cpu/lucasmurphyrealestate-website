@@ -65,10 +65,23 @@ failure is reported explicitly as a probable pause. If that alert arrives:
 
 ## Known gotcha
 
-GitHub **disables scheduled workflows in a repo with 60 days of no activity**.
-This repo is committed to regularly, so it should not trigger, but if the repo
-ever goes quiet for two months the pings stop silently and the project will pause
-again. Re-enable the schedule from the Actions tab.
+GitHub **disables scheduled workflows in a repo with 60 days of no push
+activity**, and a later push does **not** turn them back on.
+
+This bit us. No push landed between 2026-08-19 and 2026-10-23, the schedule was
+disabled after the 2026-10-19 run, and the project paused on 2026-11-29. (The job
+had also been red since 2026-08-26 with "could not reach Supabase", and those
+alerts went unread. Its logs had expired by the time anyone looked, so the cause
+of that stretch is unknown. Secrets and migration were verified correct on
+2026-12-03.)
+
+The workflow now handles the inactivity rule itself. Its last step, **Keep schedule
+alive**, calls the API to re-enable the workflow on every run, which resets the
+60-day timer. If the Actions tab ever shows the workflow as *Disabled
+(inactivity)* anyway, enable it there and run it once by hand.
+
+Failure annotations now carry curl's own error text. Annotations outlive the run
+logs, so a future red run stays diagnosable after the logs are gone.
 
 ## Checking the API by hand
 

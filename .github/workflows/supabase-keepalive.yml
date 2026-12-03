@@ -19,15 +19,22 @@ on:
     - cron: '0 13 * * 1,3,5' # 13:00 UTC Mon/Wed/Fri = 08:00 CDT
   workflow_dispatch: # lets you run it by hand from the Actions tab
 
-# GitHub disables scheduled workflows in a repo with 60 days of no activity.
-# This repo is committed to regularly, but if it ever goes quiet for two months,
-# re-enable the schedule from the Actions tab or the pings stop silently.
+# GitHub disables scheduled workflows in a repo with 60 days of no push activity,
+# and a later push does NOT turn them back on. That is exactly what happened:
+# no push between 2026-08-19 and 2026-10-23, the schedule was disabled after the
+# 2026-10-19 run, and the project paused on 2026-11-29. The "Keep schedule alive"
+# step below re-enables this workflow through the API on every run, which resets
+# the 60-day timer, so a quiet repo can no longer switch the pings off.
+
+permissions:
+  actions: write # for the self re-enable step; nothing else is needed
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+
       - name: Ping Supabase
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -60,11 +67,24 @@ jobs:
             exit 0
           fi
 
+          # Put curl's own error into the annotation, not just the log. Logs
+          # expire; annotations outlive them. The 2026-08-26..10-19 failures could
+          # not be diagnosed afterwards because only the generic message survived.
+          curl_err=$(tr '\n' ' ' < curl_err.txt 2>/dev/null | cut -c1-300)
+
           if [ "${code}" = "000" ]; then
-            echo "::error::Could not reach Supabase at all -- the project is almost certainly PAUSED. Restore it at https://supabase.com/dashboard, then re-run this workflow."
+            echo "::error::Could not reach Supabase at all (curl: ${curl_err:-no stderr}). If this is a DNS failure the project is PAUSED: restore it at https://supabase.com/dashboard, then re-run this workflow."
           else
-            echo "::error::Supabase keep-alive failed with HTTP ${code}."
+            echo "::error::Supabase keep-alive failed with HTTP ${code}. Body: $(head -c 300 response.txt 2>/dev/null)"
           fi
           echo "--- curl stderr ---"; cat curl_err.txt || true
           echo "--- response body ---"; cat response.txt || true
           exit 1
+
+      # After the ping, and always(): a failure here must never skip the ping,
+      # and a failed ping must never skip this.
+      - name: Keep schedule alive
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/supabase-keepalive.yml/enable"
