@@ -1,5 +1,5 @@
 {
-  "month": "July 2026",
+  "month": "November 2026",
   "counties": {
     "Milwaukee County": {
       "median_price": [
@@ -60,33 +60,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 290000,
+          "yoy_pct": 6.1
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 300000,
           "yoy_pct": 14.3
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 305000,
           "yoy_pct": 1.7
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 312600,
           "yoy_pct": 5.1
+        },
+        {
+          "month": "2026-06",
+          "value": 325000,
+          "yoy_pct": 4.8
         },
         {
           "month": "2026-07",
           "value": 325000,
           "yoy_pct": 4.8
+        },
+        {
+          "month": "2026-08",
+          "value": 315000,
+          "yoy_pct": 3.3
+        },
+        {
+          "month": "2026-09",
+          "value": 314950,
+          "yoy_pct": 5.0
+        },
+        {
+          "month": "2026-10",
+          "value": 290000,
+          "yoy_pct": -4.5
+        },
+        {
+          "month": "2026-11",
+          "value": 300000,
+          "yoy_pct": 7.1
         }
       ],
       "days_on_market": [
@@ -147,33 +167,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 15,
           "yoy_pct": 66.7
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 7,
           "yoy_pct": -22.2
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 6,
           "yoy_pct": 0.0
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 5,
           "yoy_pct": 0.0
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 6,
           "yoy_pct": 20.0
+        },
+        {
+          "month": "2026-07",
+          "value": 7,
+          "yoy_pct": 16.7
+        },
+        {
+          "month": "2026-08",
+          "value": 7,
+          "yoy_pct": 0.0
+        },
+        {
+          "month": "2026-09",
+          "value": 9,
+          "yoy_pct": 0.0
+        },
+        {
+          "month": "2026-10",
+          "value": 12,
+          "yoy_pct": 33.3
+        },
+        {
+          "month": "2026-11",
+          "value": 13,
+          "yoy_pct": 8.3
         }
       ],
       "sale_to_list": [
@@ -234,33 +274,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 98.9,
+          "yoy_pct": 1.0
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 101.0,
           "yoy_pct": 1.1
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 100.7,
           "yoy_pct": -1.0
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 102.5,
           "yoy_pct": 0.1
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 102.2,
           "yoy_pct": 0.2
+        },
+        {
+          "month": "2026-07",
+          "value": 101.5,
+          "yoy_pct": -0.6
+        },
+        {
+          "month": "2026-08",
+          "value": 100.2,
+          "yoy_pct": -0.4
+        },
+        {
+          "month": "2026-09",
+          "value": 98.5,
+          "yoy_pct": -1.4
+        },
+        {
+          "month": "2026-10",
+          "value": 97.6,
+          "yoy_pct": -1.0
+        },
+        {
+          "month": "2026-11",
+          "value": 97.4,
+          "yoy_pct": -0.7
         }
       ],
       "months_supply": [
@@ -321,33 +381,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 2.5,
+          "yoy_pct": 12.3
         },
         {
           "month": "2026-03",
-          "value": 2.5,
-          "yoy_pct": 13.6
-        },
-        {
-          "month": "2026-04",
           "value": 2.0,
           "yoy_pct": 4.9
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 2.0,
           "yoy_pct": 25.0
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 1.8,
           "yoy_pct": 20.0
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 1.6,
           "yoy_pct": 3.9
+        },
+        {
+          "month": "2026-07",
+          "value": 1.9,
+          "yoy_pct": 24.4
+        },
+        {
+          "month": "2026-08",
+          "value": 2.3,
+          "yoy_pct": 21.9
+        },
+        {
+          "month": "2026-09",
+          "value": 2.2,
+          "yoy_pct": 4.7
+        },
+        {
+          "month": "2026-10",
+          "value": 2.5,
+          "yoy_pct": 26.3
+        },
+        {
+          "month": "2026-11",
+          "value": 2.5,
+          "yoy_pct": 6.2
         }
       ],
       "inventory": [
@@ -408,33 +488,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 881,
+          "yoy_pct": 6.0
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 950,
           "yoy_pct": 12.6
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 1126,
           "yoy_pct": 27.2
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 1181,
           "yoy_pct": 17.5
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 1183,
           "yoy_pct": 12.5
+        },
+        {
+          "month": "2026-07",
+          "value": 1283,
+          "yoy_pct": 22.0
+        },
+        {
+          "month": "2026-08",
+          "value": 1272,
+          "yoy_pct": 16.1
+        },
+        {
+          "month": "2026-09",
+          "value": 1230,
+          "yoy_pct": 7.2
+        },
+        {
+          "month": "2026-10",
+          "value": 1327,
+          "yoy_pct": 13.0
+        },
+        {
+          "month": "2026-11",
+          "value": 1140,
+          "yoy_pct": 9.3
         }
       ],
       "new_listings": [
@@ -495,23 +595,23 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 606,
+          "yoy_pct": 17.3
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 754,
           "yoy_pct": 20.8
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 928,
           "yoy_pct": 25.6
+        },
+        {
+          "month": "2026-05",
+          "value": null,
+          "yoy_pct": null
         },
         {
           "month": "2026-06",
@@ -520,6 +620,26 @@
         },
         {
           "month": "2026-07",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
           "value": null,
           "yoy_pct": null
         }
@@ -584,33 +704,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 476000,
+          "yoy_pct": 3.5
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 507473,
           "yoy_pct": 1.5
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 520000,
           "yoy_pct": 6.1
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 539950,
           "yoy_pct": -0.9
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 550000,
           "yoy_pct": 2.8
+        },
+        {
+          "month": "2026-07",
+          "value": 525000,
+          "yoy_pct": -4.5
+        },
+        {
+          "month": "2026-08",
+          "value": 570500,
+          "yoy_pct": 10.2
+        },
+        {
+          "month": "2026-09",
+          "value": 560000,
+          "yoy_pct": 7.4
+        },
+        {
+          "month": "2026-10",
+          "value": 532500,
+          "yoy_pct": 8.7
+        },
+        {
+          "month": "2026-11",
+          "value": 525000,
+          "yoy_pct": -0.9
         }
       ],
       "days_on_market": [
@@ -671,17 +811,17 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 14,
           "yoy_pct": 40.0
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 6,
+          "yoy_pct": 0.0
+        },
+        {
+          "month": "2026-04",
+          "value": 5,
           "yoy_pct": 0.0
         },
         {
@@ -698,6 +838,26 @@
           "month": "2026-07",
           "value": 5,
           "yoy_pct": 0.0
+        },
+        {
+          "month": "2026-08",
+          "value": 8,
+          "yoy_pct": 14.3
+        },
+        {
+          "month": "2026-09",
+          "value": 7,
+          "yoy_pct": 16.7
+        },
+        {
+          "month": "2026-10",
+          "value": 9,
+          "yoy_pct": 12.5
+        },
+        {
+          "month": "2026-11",
+          "value": 12,
+          "yoy_pct": 9.1
         }
       ],
       "sale_to_list": [
@@ -758,33 +918,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 99.3,
+          "yoy_pct": -0.2
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 101.6,
           "yoy_pct": 2.3
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 101.4,
           "yoy_pct": -0.4
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 102.4,
           "yoy_pct": 0.5
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 102.3,
           "yoy_pct": 0.3
+        },
+        {
+          "month": "2026-07",
+          "value": 102.1,
+          "yoy_pct": 0.8
+        },
+        {
+          "month": "2026-08",
+          "value": 99.9,
+          "yoy_pct": -1.0
+        },
+        {
+          "month": "2026-09",
+          "value": 99.7,
+          "yoy_pct": -0.3
+        },
+        {
+          "month": "2026-10",
+          "value": 99.0,
+          "yoy_pct": -0.8
+        },
+        {
+          "month": "2026-11",
+          "value": 98.1,
+          "yoy_pct": -0.6
         }
       ],
       "months_supply": [
@@ -845,33 +1025,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 2.9,
           "yoy_pct": 16.0
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 2.43,
           "yoy_pct": 15.6
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 2.2,
           "yoy_pct": 7.2
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 1.9,
           "yoy_pct": 0.0
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 1.95,
           "yoy_pct": 5.4
+        },
+        {
+          "month": "2026-07",
+          "value": 2.15,
+          "yoy_pct": 15.0
+        },
+        {
+          "month": "2026-08",
+          "value": 2.04,
+          "yoy_pct": 10.0
+        },
+        {
+          "month": "2026-09",
+          "value": 2.2,
+          "yoy_pct": 10.2
+        },
+        {
+          "month": "2026-10",
+          "value": 2.4,
+          "yoy_pct": 16.6
+        },
+        {
+          "month": "2026-11",
+          "value": 2.7,
+          "yoy_pct": 20.8
         }
       ],
       "inventory": [
@@ -932,33 +1132,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 731,
+          "yoy_pct": 17.5
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 807,
           "yoy_pct": 24.2
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 901,
           "yoy_pct": 16.6
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 755,
           "yoy_pct": 0.5
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 1086,
           "yoy_pct": 6.9
+        },
+        {
+          "month": "2026-07",
+          "value": 1108,
+          "yoy_pct": 11.9
+        },
+        {
+          "month": "2026-08",
+          "value": 808,
+          "yoy_pct": 14.6
+        },
+        {
+          "month": "2026-09",
+          "value": 789,
+          "yoy_pct": 8.7
+        },
+        {
+          "month": "2026-10",
+          "value": 794,
+          "yoy_pct": 10.0
+        },
+        {
+          "month": "2026-11",
+          "value": 689,
+          "yoy_pct": 11.3
         }
       ],
       "new_listings": [
@@ -1019,8 +1239,8 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 278,
+          "yoy_pct": 22.5
         },
         {
           "month": "2026-03",
@@ -1044,6 +1264,26 @@
         },
         {
           "month": "2026-07",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
           "value": null,
           "yoy_pct": null
         }
@@ -1108,18 +1348,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 490000,
+          "yoy_pct": 2.0
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
+          "value": 517000,
+          "yoy_pct": 1.0
         },
         {
           "month": "2026-04",
-          "value": 506000,
-          "yoy_pct": 83.3
+          "value": 600000,
+          "yoy_pct": 16.5
         },
         {
           "month": "2026-05",
@@ -1128,13 +1368,33 @@
         },
         {
           "month": "2026-06",
-          "value": 555000,
-          "yoy_pct": 20.7
+          "value": 577500,
+          "yoy_pct": 3.9
         },
         {
           "month": "2026-07",
-          "value": 577500,
-          "yoy_pct": 3.9
+          "value": 525000,
+          "yoy_pct": 2.4
+        },
+        {
+          "month": "2026-08",
+          "value": 551500,
+          "yoy_pct": 11.0
+        },
+        {
+          "month": "2026-09",
+          "value": 523008,
+          "yoy_pct": -4.7
+        },
+        {
+          "month": "2026-10",
+          "value": 512450,
+          "yoy_pct": 0.5
+        },
+        {
+          "month": "2026-11",
+          "value": 530000,
+          "yoy_pct": 23.3
         }
       ],
       "days_on_market": [
@@ -1195,18 +1455,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 16,
           "yoy_pct": 100.0
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 7,
           "yoy_pct": 40.0
+        },
+        {
+          "month": "2026-04",
+          "value": 5,
+          "yoy_pct": -16.7
         },
         {
           "month": "2026-05",
@@ -1215,13 +1475,33 @@
         },
         {
           "month": "2026-06",
-          "value": 5,
-          "yoy_pct": -37.5
+          "value": 4,
+          "yoy_pct": -42.9
         },
         {
           "month": "2026-07",
-          "value": 4,
-          "yoy_pct": -42.9
+          "value": 5,
+          "yoy_pct": -28.6
+        },
+        {
+          "month": "2026-08",
+          "value": 8,
+          "yoy_pct": 14.3
+        },
+        {
+          "month": "2026-09",
+          "value": 7,
+          "yoy_pct": -22.2
+        },
+        {
+          "month": "2026-10",
+          "value": 11,
+          "yoy_pct": 37.5
+        },
+        {
+          "month": "2026-11",
+          "value": 14,
+          "yoy_pct": 27.3
         }
       ],
       "sale_to_list": [
@@ -1282,18 +1562,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 99.2,
+          "yoy_pct": 0.0
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
+          "value": 102.0,
+          "yoy_pct": 0.7
         },
         {
           "month": "2026-04",
-          "value": 102.0,
-          "yoy_pct": 0.7
+          "value": 101.7,
+          "yoy_pct": 1.0
         },
         {
           "month": "2026-05",
@@ -1302,13 +1582,33 @@
         },
         {
           "month": "2026-06",
-          "value": 102.1,
-          "yoy_pct": 1.0
+          "value": 101.4,
+          "yoy_pct": 0.0
         },
         {
           "month": "2026-07",
-          "value": 101.4,
-          "yoy_pct": 0.0
+          "value": 101.8,
+          "yoy_pct": 1.1
+        },
+        {
+          "month": "2026-08",
+          "value": 99.6,
+          "yoy_pct": -0.6
+        },
+        {
+          "month": "2026-09",
+          "value": 98.5,
+          "yoy_pct": -1.0
+        },
+        {
+          "month": "2026-10",
+          "value": 98.8,
+          "yoy_pct": -1.0
+        },
+        {
+          "month": "2026-11",
+          "value": 97.5,
+          "yoy_pct": -0.4
         }
       ],
       "months_supply": [
@@ -1369,18 +1669,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 2.93,
           "yoy_pct": -15.8
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 2.0,
           "yoy_pct": -9.1
+        },
+        {
+          "month": "2026-04",
+          "value": 2.2,
+          "yoy_pct": -15.4
         },
         {
           "month": "2026-05",
@@ -1389,13 +1689,33 @@
         },
         {
           "month": "2026-06",
-          "value": 2.0,
-          "yoy_pct": -13.0
+          "value": 1.9,
+          "yoy_pct": 22.6
         },
         {
           "month": "2026-07",
-          "value": 1.9,
-          "yoy_pct": 22.6
+          "value": 1.7,
+          "yoy_pct": -13.1
+        },
+        {
+          "month": "2026-08",
+          "value": 2.2,
+          "yoy_pct": -0.6
+        },
+        {
+          "month": "2026-09",
+          "value": 2.3,
+          "yoy_pct": 11.6
+        },
+        {
+          "month": "2026-10",
+          "value": 2.9,
+          "yoy_pct": 12.5
+        },
+        {
+          "month": "2026-11",
+          "value": 3.5,
+          "yoy_pct": 9.9
         }
       ],
       "inventory": [
@@ -1456,18 +1776,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 179,
+          "yoy_pct": 2.9
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
+          "value": 180,
+          "yoy_pct": 5.9
         },
         {
           "month": "2026-04",
-          "value": 180,
-          "yoy_pct": 5.9
+          "value": 160,
+          "yoy_pct": 2.6
         },
         {
           "month": "2026-05",
@@ -1476,13 +1796,33 @@
         },
         {
           "month": "2026-06",
-          "value": 171,
-          "yoy_pct": -6.6
+          "value": 188,
+          "yoy_pct": 19.0
         },
         {
           "month": "2026-07",
-          "value": 188,
-          "yoy_pct": 19.0
+          "value": 173,
+          "yoy_pct": 8.1
+        },
+        {
+          "month": "2026-08",
+          "value": 175,
+          "yoy_pct": 6.1
+        },
+        {
+          "month": "2026-09",
+          "value": 191,
+          "yoy_pct": 18.6
+        },
+        {
+          "month": "2026-10",
+          "value": 204,
+          "yoy_pct": 10.9
+        },
+        {
+          "month": "2026-11",
+          "value": 201,
+          "yoy_pct": 18.2
         }
       ],
       "new_listings": [
@@ -1553,8 +1893,8 @@
         },
         {
           "month": "2026-04",
-          "value": null,
-          "yoy_pct": null
+          "value": 115,
+          "yoy_pct": 23.7
         },
         {
           "month": "2026-05",
@@ -1568,6 +1908,26 @@
         },
         {
           "month": "2026-07",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
           "value": null,
           "yoy_pct": null
         }
@@ -1632,33 +1992,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 430000,
+          "yoy_pct": 2.4
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 455000,
           "yoy_pct": -2.6
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 485000,
           "yoy_pct": 19.1
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 481000,
           "yoy_pct": 10.6
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 475000,
           "yoy_pct": 3.3
+        },
+        {
+          "month": "2026-07",
+          "value": 481000,
+          "yoy_pct": 6.9
+        },
+        {
+          "month": "2026-08",
+          "value": 480000,
+          "yoy_pct": 6.7
+        },
+        {
+          "month": "2026-09",
+          "value": 475000,
+          "yoy_pct": 8.0
+        },
+        {
+          "month": "2026-10",
+          "value": 443000,
+          "yoy_pct": 1.4
+        },
+        {
+          "month": "2026-11",
+          "value": 485000,
+          "yoy_pct": 12.9
         }
       ],
       "days_on_market": [
@@ -1719,33 +2099,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 24,
           "yoy_pct": 4.3
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 11,
           "yoy_pct": -21.4
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 20,
           "yoy_pct": 300.0
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 5,
           "yoy_pct": -37.5
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 6,
           "yoy_pct": 0.0
+        },
+        {
+          "month": "2026-07",
+          "value": 9,
+          "yoy_pct": 28.6
+        },
+        {
+          "month": "2026-08",
+          "value": 5,
+          "yoy_pct": -37.5
+        },
+        {
+          "month": "2026-09",
+          "value": 9,
+          "yoy_pct": -5.3
+        },
+        {
+          "month": "2026-10",
+          "value": 7,
+          "yoy_pct": -25.0
+        },
+        {
+          "month": "2026-11",
+          "value": 16,
+          "yoy_pct": 6.7
         }
       ],
       "sale_to_list": [
@@ -1806,33 +2206,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 98.2,
+          "yoy_pct": -0.2
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 99.7,
           "yoy_pct": -0.3
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 101.0,
           "yoy_pct": 0.6
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 100.5,
           "yoy_pct": -0.1
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 101.9,
           "yoy_pct": 0.7
+        },
+        {
+          "month": "2026-07",
+          "value": 101.1,
+          "yoy_pct": 0.4
+        },
+        {
+          "month": "2026-08",
+          "value": 100.4,
+          "yoy_pct": 0.5
+        },
+        {
+          "month": "2026-09",
+          "value": 98.7,
+          "yoy_pct": -0.9
+        },
+        {
+          "month": "2026-10",
+          "value": 98.4,
+          "yoy_pct": -0.6
+        },
+        {
+          "month": "2026-11",
+          "value": 97.4,
+          "yoy_pct": 1.5
         }
       ],
       "months_supply": [
@@ -1893,33 +2313,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-03",
           "value": 4.3,
           "yoy_pct": 59.3
         },
         {
-          "month": "2026-04",
+          "month": "2026-03",
           "value": 2.8,
           "yoy_pct": -3.4
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 2.7,
           "yoy_pct": 42.1
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 2.09,
           "yoy_pct": -3.2
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 1.8,
           "yoy_pct": -3.9
+        },
+        {
+          "month": "2026-07",
+          "value": 2.1,
+          "yoy_pct": -19.0
+        },
+        {
+          "month": "2026-08",
+          "value": 3.3,
+          "yoy_pct": 61.4
+        },
+        {
+          "month": "2026-09",
+          "value": 2.5,
+          "yoy_pct": 10.3
+        },
+        {
+          "month": "2026-10",
+          "value": 2.6,
+          "yoy_pct": 2.5
+        },
+        {
+          "month": "2026-11",
+          "value": 3.6,
+          "yoy_pct": 35.7
         }
       ],
       "inventory": [
@@ -1980,33 +2420,53 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 175,
+          "yoy_pct": 10.8
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
-        },
-        {
-          "month": "2026-04",
           "value": 204,
           "yoy_pct": 15.3
         },
         {
-          "month": "2026-05",
+          "month": "2026-04",
           "value": 239,
           "yoy_pct": 27.8
         },
         {
-          "month": "2026-06",
+          "month": "2026-05",
           "value": 377,
           "yoy_pct": 5.6
         },
         {
-          "month": "2026-07",
+          "month": "2026-06",
           "value": 242,
           "yoy_pct": -3.2
+        },
+        {
+          "month": "2026-07",
+          "value": 362,
+          "yoy_pct": -12.6
+        },
+        {
+          "month": "2026-08",
+          "value": 284,
+          "yoy_pct": 5.2
+        },
+        {
+          "month": "2026-09",
+          "value": 277,
+          "yoy_pct": 3.0
+        },
+        {
+          "month": "2026-10",
+          "value": 264,
+          "yoy_pct": -1.5
+        },
+        {
+          "month": "2026-11",
+          "value": 246,
+          "yoy_pct": -0.4
         }
       ],
       "new_listings": [
@@ -2067,18 +2527,18 @@
         },
         {
           "month": "2026-02",
-          "value": null,
-          "yoy_pct": null
+          "value": 88,
+          "yoy_pct": 12.8
         },
         {
           "month": "2026-03",
-          "value": null,
-          "yoy_pct": null
+          "value": 125,
+          "yoy_pct": 20.2
         },
         {
           "month": "2026-04",
-          "value": 125,
-          "yoy_pct": 20.2
+          "value": null,
+          "yoy_pct": null
         },
         {
           "month": "2026-05",
@@ -2092,6 +2552,26 @@
         },
         {
           "month": "2026-07",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-08",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-09",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-10",
+          "value": null,
+          "yoy_pct": null
+        },
+        {
+          "month": "2026-11",
           "value": null,
           "yoy_pct": null
         }
