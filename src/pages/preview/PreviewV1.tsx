@@ -26,6 +26,7 @@ import soldPhoto from "@/assets/sold-photo.jpg";
 import ParallaxBand from "@/pages/preview/_shared/ParallaxBand";
 import PreviewHeader from "@/pages/preview/_shared/PreviewHeader";
 import { IMG, VID, SOCIAL, heroCounties } from "@/pages/preview/_shared/tokens";
+import { siteConfig, yearsLicensed } from "@/lib/siteConfig";
 
 /*
  * REDESIGN PREVIEW — Direction 1: "Local Guide"
@@ -124,6 +125,7 @@ const reviews = [
 const stats: [string, string][] = [
   ["4", "Counties served"],
   ["5★", "Average client rating"],
+  [siteConfig.closedVolumeDisplay, "Total transaction volume"],
 ];
 
 const fadeUp = {
@@ -269,7 +271,7 @@ const credentials = [
   { value: "PSA", title: "Pricing Strategy Advisor", blurb: "An NAR certification in pricing, so I value homes and structure offers on rigorous market data." },
   { value: "ABR", title: "Accredited Buyer's Representative", blurb: "The premier NAR buyer designation, so I negotiate the strongest terms in your corner." },
   { value: "4+", title: "Years investing in real estate", blurb: "House hacking and analyzing deals before I ever listed one." },
-  { value: "2+", title: "Years as a licensed agent", blurb: "Full-time in the Milwaukee and Waukesha markets I call home." },
+  { value: `${yearsLicensed()}+`, title: "Years as a licensed agent", blurb: "Full-time in the Milwaukee and Waukesha markets I call home." },
 ];
 
 function CredentialsCarousel() {

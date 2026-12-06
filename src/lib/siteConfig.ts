@@ -36,7 +36,26 @@ export const siteConfig = {
   },
   counties: ["Milwaukee", "Waukesha", "Ozaukee", "Washington"] as const,
   defaultOgImage: "/og-image.png",
+  // Wisconsin license issued 2024-08-01. "Years as a licensed agent" is derived from this
+  // (see yearsLicensed), so it ticks up every August on its own. Never hardcode the count.
+  licensedSince: "2024-08-01",
+  // Lifetime closed volume, ALL sides incl. outbound referrals, rounded DOWN for display.
+  // Source of truth: Realtor OS Commissions sheet, tab "Commissions Calculator + Cap",
+  // "Closed Transactions" block. The sheet's "Total Volume Closed" row EXCLUDES referrals,
+  // so display = that row + the Referral rows' Closed Price.
+  // As of 2026-12-06: $3,555,750 (9 sides, incl. Lucas's self-represented MacArthur Rd
+  // purchase) + $1,155,000 referrals = $4,710,750. Rental duplex (2022, pre-license) excluded.
+  // Update from the sheet, never by estimate.
+  closedVolumeDisplay: "$4.7M+",
 } as const;
+
+/** Whole years licensed as of `now`. Increments on each Aug 1 anniversary of licensedSince. */
+export function yearsLicensed(now: Date = new Date()): number {
+  const [y, m, d] = siteConfig.licensedSince.split("-").map(Number);
+  let years = now.getFullYear() - y;
+  if (now.getMonth() + 1 < m || (now.getMonth() + 1 === m && now.getDate() < d)) years -= 1;
+  return Math.max(years, 0);
+}
 
 /** All known profile URLs, used as schema.org `sameAs` for entity disambiguation. */
 export const sameAsProfiles: string[] = Object.values(siteConfig.social);

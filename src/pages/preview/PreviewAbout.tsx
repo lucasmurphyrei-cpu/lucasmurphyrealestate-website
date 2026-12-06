@@ -5,6 +5,7 @@ import PreviewHeader from "@/pages/preview/_shared/PreviewHeader";
 import PreviewFooter from "@/pages/preview/_shared/PreviewFooter";
 import { IMG, SOCIAL } from "@/pages/preview/_shared/tokens";
 import Seo from "@/components/seo/Seo";
+import { yearsLicensed } from "@/lib/siteConfig";
 import headshot from "@/assets/lucas-murphy-headshot.jpeg";
 
 const CALENDLY = "https://calendly.com/lucasmurphyrei";
@@ -12,7 +13,7 @@ const CALENDLY = "https://calendly.com/lucasmurphyrei";
 const CREDS = [
   { value: "PSA", label: "Pricing Strategy Advisor" },
   { value: "ABR", label: "Accredited Buyer's Representative" },
-  { value: "2+", label: "Years as a licensed agent" },
+  { value: `${yearsLicensed()}+`, label: "Years as a licensed agent" },
   { value: "4+", label: "Years investing in real estate" },
 ];
 

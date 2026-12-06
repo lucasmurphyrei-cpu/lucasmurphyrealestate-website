@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { siteConfig, absoluteUrl } from "./siteConfig";
+import { siteConfig, absoluteUrl, yearsLicensed } from "./siteConfig";
 
 describe("siteConfig", () => {
   it("has a SITE_URL with no trailing slash", () => {
@@ -10,6 +10,13 @@ describe("siteConfig", () => {
   it("serves four Wisconsin counties", () => {
     expect(siteConfig.counties).toHaveLength(4);
     expect(siteConfig.counties).toContain("Waukesha");
+  });
+
+  it("yearsLicensed ticks up on each Aug 1 anniversary", () => {
+    expect(yearsLicensed(new Date(2026, 6, 31))).toBe(1); // Jul 31 2026
+    expect(yearsLicensed(new Date(2026, 7, 1))).toBe(2); // Aug 1 2026
+    expect(yearsLicensed(new Date(2026, 11, 6))).toBe(2); // Dec 6 2026
+    expect(yearsLicensed(new Date(2027, 7, 1))).toBe(3); // Aug 1 2027
   });
 
   it("absoluteUrl joins a path onto the site URL exactly once", () => {
